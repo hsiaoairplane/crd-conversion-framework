@@ -2,6 +2,8 @@ module github.com/hsiaoairplane/crd-conversion-framework
 
 go 1.27.0
 
+toolchain go1.27.5
+
 require (
 	github.com/sirupsen/logrus v1.10.2
 	k8s.io/apiextensions-apiserver v0.38.0
@@ -14,7 +16,7 @@ require (
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
